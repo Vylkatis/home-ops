@@ -27,4 +27,5 @@ resources:
   - spegel.yaml
   - stakater.yaml
   - truecharts.yaml
+  - cnpg.yaml
 # more goes here!

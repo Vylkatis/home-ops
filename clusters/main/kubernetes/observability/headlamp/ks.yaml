@@ -7,7 +7,7 @@ spec:
   interval: 1h
   retryInterval: 10m
   timeout: 10m
-  path: kubernetes/apps/observability/headlamp/app
+  path: clusters/main/kubernetes/observability/headlamp/app
   prune: true
   sourceRef:
     kind: GitRepository
