@@ -5,6 +5,8 @@ metadata:
   namespace: flux-system
 spec:
   interval: 10m
+  dependsOn:
+    - name: cloudnative-pg
   path: clusters/main/kubernetes/system/plugin-barman-cloud/app
   prune: true
   sourceRef:
