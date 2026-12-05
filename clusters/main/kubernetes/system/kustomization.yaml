@@ -15,3 +15,5 @@ resources:
   - system-upgrade
   - volsync/ks.yaml
   - cnpg-system
+  - cloudnative-pg/ks.yaml
+  - plugin-barman-cloud/ks.yaml
